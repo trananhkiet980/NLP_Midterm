@@ -1,0 +1,35 @@
+=== Trình sinh ngôn ngữ NGram / LSTM ===
+Nhập 'exit' để thoát chương trình.
+
+
+Chọn mô hình:
+1 - NGram
+2 - LSTM
+→ Kết quả sinh:
+chủ_tịch hồ chí_minh là người danh_nhân_văn hóa kiệt_xuất với khát_vọng hòa_bình cho nhân_loại người_dân cả nước tôn_trọng kỷ_luật và sống có trách_nhiệm chúng_ta luôn ghi_nhớ
+
+Chọn mô hình:
+1 - NGram
+2 - LSTM
+Huấn luyện mô hình 1-gram...
+→ Kết quả sinh:
+chủ_tịch hồ chí_minh là người dân_tộc với việt_nam kiệt_xuất nước niềm giản_dị chúng_ta cách_mạng cho khiêm_tốn với chí_minh nước việt người với son sinh_viên toàn
+
+Chọn mô hình:
+1 - NGram
+2 - LSTM
+Huấn luyện mô hình 2-gram...
+→ Kết quả sinh:
+chủ_tịch hồ chí_minh là người anh_hùng giải_phóng dân_tộc việt_nam với đời cho nhân_loại người khơi sống giản_dị , gần_gũi với khát_vọng trẻ lòng tận_tụy vì
+
+Chọn mô hình:
+1 - NGram
+2 - LSTM
+Huấn luyện mô hình 3-gram...
+→ Kết quả sinh:
+chủ_tịch hồ chí_minh là người danh_nhân_văn hóa kiệt_xuất niềm kính_yêu truyền_cảm_hứng dân_tộc các em và chí_minh_danh cảm_hứng cảm_hứng sự_nghiệp tốt nhân_dân dân_tộc_người_dân tự_lực tổ_quốc chí_minh_danh
+
+Chọn mô hình:
+1 - NGram
+2 - LSTM
+Thoát chương trình...
